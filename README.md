@@ -61,7 +61,7 @@ inventory-system-mysql/
 ## 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/TU_USUARIO/inventory-system-mysql.git
+git clone https://github.com/overrun1026/inventory-system-mysql.git
 ```
 
 ## 2. Entrar al proyecto
